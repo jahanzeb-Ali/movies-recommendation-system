@@ -68,7 +68,7 @@ movie-recommender/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/your-username/movie-recommender.git
+git clone https://github.com/jahanzeb-Ali/movie-recommender-system.git
 cd movie-recommender
 ```
 
